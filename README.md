@@ -3,11 +3,13 @@ About types-toml-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/types-toml-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/python/typeshed
+Home: https://pypi.org/project/types-toml
 
 Package license: Apache-2.0 AND MIT
 
 Summary: Typing stubs for toml
+
+Development: https://github.com/python/typeshed/tree/main/stubs/toml
 
 Current build status
 ====================
