@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.8.20260518"
+  version: "0.10.8.20261226"
 
 package:
   name: types-toml
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-toml/types_toml-${{ version }}.tar.gz
-  sha256: 80e10facd24fdeda9d5c672187d72be3ac284843788d67f5aae59e3e016db6fe
+  sha256: 8e99b32c46e8aef57376fb3354562b3be2f03d08364e4ed61a2f1d501541d42a
 
 build:
   number: 0
